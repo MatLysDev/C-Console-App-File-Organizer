@@ -1,0 +1,17 @@
+{
+  ".jpg": "Images",
+  ".png": "Images",
+  ".gif": "GIFs",
+  ".mp3": "Music",
+  ".wav": "Music",
+  ".mov": "Videos",
+  ".mp4": "Videos",
+  ".mkv": "Videos",
+  ".txt": "Documents",
+  ".pdf": "Documents",
+  ".doc": "Documents",
+  ".docx": "Documents",
+  ".obj": "Models",
+  ".fbx": "Models",
+  ".jpeg": "Images"
+}
