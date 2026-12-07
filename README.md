@@ -50,6 +50,15 @@ dotnet run
 
 4. Follow the prompts for input and confirm your folder selections.
 
+## Example run
+
+The organizer sorted 66 files into seven folders based on their extensions
+and saved a timestamped log in the output folder.
+
+<img width="445" height="292" alt="fileorg" src="https://github.com/user-attachments/assets/8be64aa9-5f2d-405f-8683-7a888e0250a5" />
+
+<img width="740" height="484" alt="orgfold" src="https://github.com/user-attachments/assets/2fa05817-ca6c-400c-81b3-8d048467f0fd" />
+
 ## Configuration ##
 
 The application uses a extensions.json file to map file extensions to folders. Example:
