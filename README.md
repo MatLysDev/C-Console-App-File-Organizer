@@ -21,9 +21,11 @@ A C# console application that organizes files in a folder based on their extensi
 
 2. Open the project in Visual Studio or your preferred C# IDE.
 
-3. Build the project (requires .NET 6 or later).
+3. Build the project (requires .NET 8 sdk or later).
 
 ## Usage ##
+
+The organizer sorts files directly inside the selected folder. Files in subfolders stay where they are (for now).
 
 1. Run the application:
 
